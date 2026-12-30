@@ -1,16 +1,16 @@
-## Hi there 👋
+<h2 align="center">
+Welcome.
+</h2>
 
-<!--
-**wung-josh/wung-josh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Undergraduate @ Brown studying computational neuroscience and applied mathematics.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+deep learning | mechanistic interpretability | LLM post-training | EEG/neural data analysis | BCI | neurological conditions
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<p align="center">
+Contact me at wung.josh@gmail.com
+</p>
